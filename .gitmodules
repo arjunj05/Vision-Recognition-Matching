@@ -1,0 +1,6 @@
+[submodule "Deep-Learning-Scene-Recognition"]
+	path = Deep-Learning-Scene-Recognition
+	url = https://github.com/arjunj05/Deep-Learning-Scene-Recognition.git
+[submodule "Sift-Local-Feature-Detector"]
+	path = Sift-Local-Feature-Detector
+	url = https://github.com/arjunj05/Sift-Local-Feature-Detector.git
